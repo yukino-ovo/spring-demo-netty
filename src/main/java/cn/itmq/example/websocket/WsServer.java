@@ -13,7 +13,7 @@ import java.util.function.BooleanSupplier;
 
 public class WsServer {
     public static void main(String[] args) {
-        EventLoopGroup bossGroup=new NioEventLoopGroup(1);
+        EventLoopGroup bossGroup=new NioEventLoopGroup(2);
         EventLoopGroup workerGroup=new NioEventLoopGroup();
 
         try{
